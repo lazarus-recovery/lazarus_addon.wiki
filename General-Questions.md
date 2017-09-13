@@ -18,9 +18,11 @@ The short answer is no, and we are working on another way to trigger the form re
 
 With Lazarus 3.0 we switched from using the browser context menu to injecting a Lazarus icon for several reasons...
 
-    Some WYSIWYG online editors capture the right-click / control-click / double tap to show their own menu, and we can't easily inject a lazarus menu item into all of them.
-    Some Lazarus 2.x users were telling us they tended to forget they had Lazarus installed, the icon means people won't forget.
-    We were a bit worried about the privacy considerations for people who had forgotten that Lazarus was installed - or had had it installed for them, the icon makes it impossible for them to forget about it
+* Some WYSIWYG online editors capture the right-click / control-click / double tap to show their own menu, and we can't easily inject a lazarus menu item into all of them.  
+
+* Some Lazarus 2.x users were telling us they tended to forget they had Lazarus installed, the icon means people won't forget.  
+
+* We were a bit worried about the privacy considerations for people who had forgotten that Lazarus was installed - or had had it installed for them, the icon makes it impossible for them to forget about it
 
 ... but more recently we have discovered a large number of problems with injecting the icon, it can get annoying, it doesn't *always* work, and we're working on a way to overcome the above issues without requiring an icon to appear next to each form field you start editing
 
