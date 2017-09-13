@@ -1,19 +1,22 @@
  The 3 Step Guide to Lazarus Form Recovery
 
 After installing Lazarus, whenever something goes wrong with a web form, instead of pulling your hair out and screaming in frustration, you'll find that all you need to do is... 
-1: Navigate back to the form you were working on, and click inside a text box. 
+1: Navigate back to the form you were working on, and click inside a text box.   
+
 
 ![Screenshot 1](https://sierracircle.org/img/l1.png)
 
 
 
-2: Click the Lazarus icon to show a history of previous form entries: 
+2: Click the Lazarus icon to show a history of previous form entries:  
+
 
 ![Screenshot 1](https://sierracircle.org/img/l2.png)
 
 
 
-3: As you mouse over the list,  a live preview appears inside the form. Click to select the version you want to recover.
+3: As you mouse over the list,  a live preview appears inside the form. Click to select the version you want to recover.  
+
 
 ![Screenshot 1](https://sierracircle.org/img/l3.png)
 
